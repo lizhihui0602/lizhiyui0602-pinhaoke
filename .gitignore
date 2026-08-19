@@ -1,0 +1,4 @@
+node_modules/
+data/groups.json
+.env
+.DS_Store

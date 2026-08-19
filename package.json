@@ -1,0 +1,13 @@
+{
+  "name": "tonghuazhen-group-buying",
+  "version": "1.0.0",
+  "description": "童画镇美术馆八周年庆 · 拼好课活动",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "qrcode": "^1.5.4"
+  }
+}
